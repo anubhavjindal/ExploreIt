@@ -1,2 +1,18 @@
 # ExploreIt
-ExploreIt! is a Content Management System created using PHP, Bootstrap, HTML, CSS, JavaScript. ExploreIt! has various different sections like Music, Java, Earth, Space, Movies, etc for exploring. Each section has various posts which can be added by users and are monitored by Administrators. ExploreIt! allows new registrations and also provides live statistics and control over posts and user accounts.
+
+A content management system built with PHP, with sections for Music, Java, Earth, Space, Movies, and more.
+
+## Features
+
+- Topic sections with user-submitted posts
+- User registration and accounts
+- Administrator moderation of posts and users
+- Live site statistics
+
+## Tech stack
+
+PHP, JavaScript, Bootstrap, HTML, CSS.
+
+---
+
+Built by [Anubhav Jindal](https://anubhavjindal.com). More projects at [anubhavjindal.com](https://anubhavjindal.com).
